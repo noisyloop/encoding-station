@@ -15,9 +15,12 @@
     />
 
     <!-- React + Babel (no build step) -->
-    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
-    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
-    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script crossorigin="anonymous" src="https://unpkg.com/react@18.3.1/umd/react.production.min.js"
+      integrity="sha384-DGyLxAyjq0f9SPpVevD6IgztCFlnMF6oW/XQGmfe+IsZ8TqEiDrcHkMLKI6fiB/Z"></script>
+    <script crossorigin="anonymous" src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"
+      integrity="sha384-gTGxhz21lVGYNMcdJOyq01Edg0jhn/c22nsx0kyqP0TxaV5WVdsSH1fSDUf5YJj1"></script>
+    <script crossorigin="anonymous" src="https://unpkg.com/@babel/standalone@8.1.4/babel.min.js"
+      integrity="sha384-q1EbcdHUZLJYob4KJ941nR9N96CxxuF+guOaAjzQH2JIzs0NITaYZhZr+3/bAKk7"></script>
     <script>
       // Force the classic JSX runtime (React.createElement) so the in-browser
       // transform produces no ESM `import` statements — required for a
